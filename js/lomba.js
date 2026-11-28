@@ -27,3 +27,8 @@
     };
   };
 })();
+(function () {
+  const s = document.createElement('script');
+  s.src = 'js/minigames_fix.js';
+  document.body.appendChild(s);
+})();
