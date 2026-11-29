@@ -611,6 +611,7 @@
       ['nilai', 'Program Penilaian', 'Skor, bintang, dan laporan.', 'nilai', 'c9'],
       ['absen', 'Absen Kehadiran', 'Catat kehadiran siswa.', 'absen', 'c10'],
       ['planning', 'Planning Pembelajaran', 'Panduan dan checklist guru.', 'planning', 'c11'],
+      ['lkpd', 'LKPD Proyek', 'Proyek kelompok & presentasi.', 'm_lkpd', 'c15'],
       ['integrasi', 'Integrasi Platform', 'Canva, AI Studio, Zeepquiz, Wordwall.', 'm_integrasi', 'c16'],
       ['offline', 'Mode Offline', 'Pasang & mainkan tanpa internet.', 'm_offline', 'c17'],
       ['lomba', 'Rekap dan Upload', 'Rekap, misi, toko, sertifikat.', 'lomba', 'c13'],
