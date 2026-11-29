@@ -5,6 +5,7 @@
 
    LAYAR (ringkas, semua langsung terlihat)
    - Satu baris judul + tombol Mulai, satu baris tombol tambah, lalu kisi thumbnail.
+   - Seluruh panel BISA DIGULIR (scroll) ke bawah; judul + tombol Mulai tetap menempel di atas.
    - Tambah foto sebanyak-banyaknya sekaligus (otomatis dikompres, tanpa batas 3 MB).
    - Tambah banyak link sekaligus: YouTube, Google Drive, Google Slides/Docs/Sheets, MP4.
    - Seret & lepas foto ke halaman. Edit judul/keterangan, hapus.
@@ -227,9 +228,9 @@
      CSS
      ========================================================= */
   const CSS = `
-.ppx-wrap{max-width:1000px;margin:0 auto 96px;padding:12px;background:rgba(255,255,255,.95);border-radius:18px;box-shadow:0 6px 24px rgba(0,0,0,.2);color:#1e293b;font-family:inherit}
+.ppx-wrap{max-width:1000px;margin:0 auto 6px;padding:0 12px 14px;background:rgba(255,255,255,.95);border-radius:18px;box-shadow:0 6px 24px rgba(0,0,0,.2);color:#1e293b;font-family:inherit;box-sizing:border-box;max-height:calc(100vh - 125px);max-height:calc(100dvh - 125px);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
 .ppx-wrap [hidden]{display:none!important}
-.ppx-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ppx-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;position:sticky;top:0;z-index:3;background:#fff;padding:12px 0 8px;margin-bottom:2px;border-bottom:1px solid #f1f5f9}
 .ppx-ttl{flex:1;min-width:150px;display:flex;align-items:center;gap:8px}
 .ppx-ttl b{font-size:17px}
 .ppx-cnt{background:#ede9fe;color:#6d28d9;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:800;white-space:nowrap}
@@ -254,7 +255,7 @@
 .ppx-msg{border-radius:10px;padding:7px 12px;margin-bottom:10px;font-size:12.5px;font-weight:700;background:#fef9c3;color:#854d0e}
 .ppx-msg.err{background:#fee2e2;color:#991b1b}
 .ppx-msg.ok{background:#dcfce7;color:#166534}
-.ppx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px;max-height:calc(100vh - 300px);min-height:150px;overflow-y:auto;padding:2px}
+.ppx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px;padding:2px}
 .ppx-empty{text-align:center;padding:26px 10px;color:#94a3b8;font-size:13px}
 .ppx-empty div{font-size:40px}
 .ppx-card{position:relative;background:#fff;border:2px solid #e9e5ff;border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .15s,box-shadow .15s}
