@@ -28,7 +28,10 @@
   };
 })();
 (function () {
-  const s = document.createElement('script');
-  s.src = 'js/minigames_fix.js';
-  document.body.appendChild(s);
+  ['js/minigames_fix.js', 'js/presentasi_pro.js'].forEach(function (src) {
+    const s = document.createElement('script');
+    s.src = src;
+    s.async = false;
+    document.body.appendChild(s);
+  });
 })();
