@@ -27,6 +27,9 @@
     };
   };
 })();
+
+/* Perbaikan mini-game (Pesawat & Tetris) + Presentasi Kelas versi baru.
+   Dimuat setelah semua skrip lain agar menggantikan versi lama di index.html. */
 (function () {
   ['js/minigames_fix.js', 'js/presentasi_pro.js'].forEach(function (src) {
     const s = document.createElement('script');
